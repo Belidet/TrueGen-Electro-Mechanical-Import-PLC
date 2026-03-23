@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="TrueGen Electro-Mechanical Import PLC - Premier importer of brand-new Yuchai and Weichai generators and genuine spare parts in Ethiopia and East Africa.">
+    <meta name="theme-color" content="#E67E22">
+    <title>TrueGen | Premier Generator Importer - Yuchai & Weichai</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Header / Navigation with Glassmorphism -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="logo-text">
+                    TrueGen<span>Import PLC</span>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link" data-nav-link>Home</a></li>
+                    <li><a href="#generators" class="nav-link" data-nav-link>Generators</a></li>
+                    <li><a href="#spare-parts" class="nav-link" data-nav-link>Spare Parts</a></li>
+                    <li><a href="#manufacturers" class="nav-link" data-nav-link>Manufacturers</a></li>
+                    <li><a href="#how-it-works" class="nav-link" data-nav-link>How It Works</a></li>
+                    <li><a href="#contact" class="nav-link" data-nav-link>Contact</a></li>
+                </ul>
+                <button class="btn-primary quote-nav-btn" id="quoteNavBtn" data-quote-trigger>
+                    <span>Request Quote</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>Authorized Importer Since 2015</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Power Your World with <span class="gradient-text">TrueGen</span>
+                    </h1>
+                    <p class="hero-subtitle">Authorized importer of Yuchai and Weichai generators. <strong>100% brand new units</strong> with <strong>full manufacturer warranty</strong>. Serving Ethiopia and East Africa.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary btn-lg" id="heroQuoteBtn" data-quote-trigger>
+                            <span>Get Your Instant Quote</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn-outline btn-lg" id="heroBrowseBtn">
+                            <span>View Specifications</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll to explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Manufacturer Partners Section with 3D Tilt Cards -->
+        <section class="manufacturers" id="manufacturers">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Partners</span>
+                    <h2 class="section-title">Trusted <span class="gradient-text">Manufacturers</span></h2>
+                    <p class="section-desc">Direct factory partnerships with China's leading generator manufacturers</p>
+                </div>
+                
+                <div class="manufacturers-grid">
+                    <!-- Yuchai Card -->
+                    <div class="manufacturer-card tilt-card" data-tilt>
+                        <div class="manufacturer-image">
+                            <img src="https://images.unsplash.com/photo-1562408590-e32931084e23?w=800&h=500&fit=crop" alt="Yuchai generator manufacturing facility" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="manufacturer-content">
+                            <div class="manufacturer-logo">
+                                <i class="fas fa-industry"></i>
+                                <h3>Yuchai</h3>
+                            </div>
+                            <p class="manufacturer-desc">Guangxi Yuchai Machinery Group – One of China's top three diesel engine manufacturers with over 70 years of excellence.</p>
+                            <div class="manufacturer-stats">
+                                <div class="stat">
+                                    <span class="stat-number">20-2000</span>
+                                    <span class="stat-label">kVA Range</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">70+</span>
+                                    <span class="stat-label">Years</span>
+                                </div>
+                            </div>
+                            <div class="manufacturer-specs">
+                                <span><i class="fas fa-leaf"></i> Fuel-efficient</span>
+                                <span><i class="fas fa-certificate"></i> ISO 9001, CE</span>
+                            </div>
+                            <button class="btn-outline-sm view-yuchai-btn" data-manufacturer-view="yuchai">
+                                View Products <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Weichai Card -->
+                    <div class="manufacturer-card tilt-card" data-tilt>
+                        <div class="manufacturer-image">
+                            <img src="https://images.unsplash.com/photo-1581092160560-1c1e428e9d65?w=800&h=500&fit=crop" alt="Weichai large-bore generator series" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="manufacturer-content">
+                            <div class="manufacturer-logo">
+                                <i class="fas fa-charging-station"></i>
+                                <h3>Weichai</h3>
+                            </div>
+                            <p class="manufacturer-desc">Weichai Power Co., Ltd. – China's largest diesel engine manufacturer with a global service network.</p>
+                            <div class="manufacturer-stats">
+                                <div class="stat">
+                                    <span class="stat-number">80+</span>
+                                    <span class="stat-label">Power Stations</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">150+</span>
+                                    <span class="stat-label">Countries</span>
+                                </div>
+                            </div>
+                            <div class="manufacturer-specs">
+                                <span><i class="fas fa-globe"></i> Global network</span>
+                                <span><i class="fas fa-microchip"></i> Large-bore series</span>
+                            </div>
+                            <button class="btn-outline-sm view-weichai-btn" data-manufacturer-view="weichai">
+                                View Products <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Generators Section with Filtering -->
+        <section class="generators" id="generators">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Products</span>
+                    <h2 class="section-title">Brand New <span class="gradient-text">Generators</span></h2>
+                    <p class="section-desc">Factory-direct pricing on 100% brand new units with full manufacturer warranty</p>
+                </div>
+                
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All Generators</button>
+                    <button class="filter-btn" data-filter="yuchai">Yuchai</button>
+                    <button class="filter-btn" data-filter="weichai">Weichai</button>
+                </div>
+                
+                <div class="generators-grid" id="generatorsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Spare Parts Section -->
+        <section class="spare-parts" id="spare-parts">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Genuine Parts</span>
+                    <h2 class="section-title">OEM <span class="gradient-text">Spare Parts</span></h2>
+                    <p class="section-desc">100% genuine OEM parts guaranteed quality and perfect compatibility</p>
+                </div>
+                
+                <div class="parts-grid" id="partsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2 class="section-title">The <span class="gradient-text">TrueGen</span> Advantage</h2>
+                    <p class="section-desc">What makes us your trusted partner for power solutions</p>
+                </div>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card tilt-card" data-tilt>
+                        <div class="benefit-icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>100% Brand New Units</h3>
+                        <p>Never used, never refurbished. Factory-fresh generators with full warranty.</p>
+                    </div>
+                    <div class="benefit-card tilt-card" data-tilt>
+                        <div class="benefit-icon"><i class="fas fa-handshake"></i></div>
+                        <h3>Authorized Importer</h3>
+                        <p>Direct factory partnership with Yuchai and Weichai.</p>
+                    </div>
+                    <div class="benefit-card tilt-card" data-tilt>
+                        <div class="benefit-icon"><i class="fas fa-microchip"></i></div>
+                        <h3>OEM Genuine Parts</h3>
+                        <p>Guaranteed quality and perfect compatibility.</p>
+                    </div>
+                    <div class="benefit-card tilt-card" data-tilt>
+                        <div class="benefit-icon"><i class="fas fa-warehouse"></i></div>
+                        <h3>Local Inventory</h3>
+                        <p>Stock available in Ethiopia for quick delivery.</p>
+                    </div>
+                    <div class="benefit-card tilt-card" data-tilt>
+                        <div class="benefit-icon"><i class="fas fa-tags"></i></div>
+                        <h3>Bulk Order Discounts</h3>
+                        <p>Special pricing for resellers and volume buyers.</p>
+                    </div>
+                    <div class="benefit-card tilt-card" data-tilt>
+                        <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+                        <h3>Technical Support</h3>
+                        <p>Installation guidance and after-sales assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Simple Process</span>
+                    <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                    <p class="section-desc">Get your generator in four easy steps</p>
+                </div>
+                
+                <div class="steps-container">
+                    <div class="step" data-step>
+                        <div class="step-number">1</div>
+                        <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+                        <h3>Send Request</h3>
+                        <p>Submit inquiry via form, WhatsApp, or phone call</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step" data-step data-delay="100">
+                        <div class="step-number">2</div>
+                        <div class="step-icon"><i class="fas fa-search"></i></div>
+                        <h3>We Source</h3>
+                        <p>We locate exact generator from manufacturer inventory</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step" data-step data-delay="200">
+                        <div class="step-number">3</div>
+                        <div class="step-icon"><i class="fas fa-wallet"></i></div>
+                        <h3>Confirm & Pay</h3>
+                        <p>You approve quote and make payment</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step" data-step data-delay="300">
+                        <div class="step-number">4</div>
+                        <div class="step-icon"><i class="fas fa-truck"></i></div>
+                        <h3>Delivery/Pickup</h3>
+                        <p>Receive generator or pick up from our warehouse</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Client Stories</span>
+                    <h2 class="section-title">What Our <span class="gradient-text">Customers</span> Say</h2>
+                    <p class="section-desc">Trusted by businesses across Ethiopia and East Africa</p>
+                </div>
+                
+                <div class="testimonials-slider" id="testimonialsSlider"></div>
+                <div class="slider-controls">
+                    <button class="slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+                    <p class="section-desc">Talk to an expert for quotes, technical support, or any inquiries</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-content">
+                                <h4>Location</h4>
+                                <p>Bole Sub-city, Addis Ababa, Ethiopia</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div class="info-content">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+251913748707">+251 913 748 707</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-content">
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@trugen.com">info@trugen.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="info-content">
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/251913748707?text=Hello%20TrueGen%2C%20I'm%20interested%20in%20your%20generators" target="_blank">Click to chat <i class="fas fa-external-link-alt"></i></a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-clock"></i></div>
+                            <div class="info-content">
+                                <h4>Business Hours</h4>
+                                <p>Monday – Friday: 8:00 AM – 5:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group floating-group">
+                            <input type="text" id="contactName" placeholder=" " required>
+                            <label for="contactName">Full Name *</label>
+                            <i class="fas fa-user form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="email" id="contactEmail" placeholder=" " required>
+                            <label for="contactEmail">Email Address *</label>
+                            <i class="fas fa-envelope form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="tel" id="contactPhone" placeholder=" ">
+                            <label for="contactPhone">Phone Number</label>
+                            <i class="fas fa-phone form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <select id="contactSubject" required>
+                                <option value="" disabled selected></option>
+                                <option value="Sales Inquiry">Sales Inquiry</option>
+                                <option value="Technical Support">Technical Support</option>
+                                <option value="Spare Parts">Spare Parts</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <label for="contactSubject">Subject *</label>
+                            <i class="fas fa-tag form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <textarea id="contactMessage" rows="4" placeholder=" " required></textarea>
+                            <label for="contactMessage">Your Message *</label>
+                            <i class="fas fa-comment form-icon"></i>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>TrueGen<span>Import PLC</span></span>
+                    </div>
+                    <p>Authorized importer of Yuchai and Weichai brand-new generators and genuine spare parts.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#generators">Generators</a></li>
+                        <li><a href="#spare-parts">Spare Parts</a></li>
+                        <li><a href="#manufacturers">Manufacturers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#" data-quote-trigger>Request Quote</a></li>
+                        <li><a href="#">Technical Support</a></li>
+                        <li><a href="#">Warranty Information</a></li>
+                        <li><a href="#">Download Catalog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with new arrivals and offers.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" id="newsletterEmail">
+                        <button class="btn-subscribe" id="subscribeBtn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> TrueGen Electro-Mechanical Import PLC. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal with Glassmorphism -->
+    <div class="modal" id="quoteModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+            <div class="modal-header">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <h2>Request a Quote</h2>
+                <p class="modal-subtitle">Fill out the form and our team will respond within 24 hours</p>
+            </div>
+            <form id="quoteForm">
+                <div class="modal-grid">
+                    <div class="modal-column">
+                        <div class="form-group floating-group">
+                            <input type="text" id="quoteName" placeholder=" " required>
+                            <label for="quoteName">Full Name *</label>
+                            <i class="fas fa-user form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="text" id="quoteCompany" placeholder=" ">
+                            <label for="quoteCompany">Company Name</label>
+                            <i class="fas fa-building form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="email" id="quoteEmail" placeholder=" " required>
+                            <label for="quoteEmail">Email Address *</label>
+                            <i class="fas fa-envelope form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="tel" id="quotePhone" placeholder=" " required>
+                            <label for="quotePhone">Phone Number *</label>
+                            <i class="fas fa-phone form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <select id="quoteCountry" required>
+                                <option value="" disabled selected></option>
+                                <option value="Ethiopia">Ethiopia</option>
+                                <option value="Kenya">Kenya</option>
+                                <option value="Uganda">Uganda</option>
+                                <option value="Tanzania">Tanzania</option>
+                                <option value="Rwanda">Rwanda</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <label for="quoteCountry">Country *</label>
+                            <i class="fas fa-globe form-icon"></i>
+                        </div>
+                    </div>
+                    <div class="modal-column">
+                        <div class="form-group floating-group">
+                            <select id="quoteProductType">
+                                <option value="" disabled selected></option>
+                                <option value="Generator">Generator</option>
+                                <option value="Spare Parts">Spare Parts</option>
+                                <option value="Both">Both</option>
+                            </select>
+                            <label for="quoteProductType">Product Type</label>
+                            <i class="fas fa-tag form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <select id="quoteBrand">
+                                <option value="" disabled selected></option>
+                                <option value="Yuchai">Yuchai</option>
+                                <option value="Weichai">Weichai</option>
+                                <option value="No Preference">No Preference</option>
+                            </select>
+                            <label for="quoteBrand">Brand Preference</label>
+                            <i class="fas fa-industry form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="number" id="quotePower" placeholder=" ">
+                            <label for="quotePower">Power Requirement (kVA)</label>
+                            <i class="fas fa-bolt form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <input type="number" id="quoteQuantity" value="1" min="1">
+                            <label for="quoteQuantity">Quantity</label>
+                            <i class="fas fa-cubes form-icon"></i>
+                        </div>
+                        <div class="form-group floating-group">
+                            <select id="quotePhase">
+                                <option value="" disabled selected></option>
+                                <option value="Single Phase">Single Phase</option>
+                                <option value="Three Phase">Three Phase</option>
+                                <option value="Not Sure">Not Sure</option>
+                            </select>
+                            <label for="quotePhase">Voltage / Phase</label>
+                            <i class="fas fa-microchip form-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group floating-group">
+                    <select id="quoteApplication">
+                        <option value="" disabled selected></option>
+                        <option value="Residential">Residential</option>
+                        <option value="Commercial">Commercial</option>
+                        <option value="Industrial">Industrial</option>
+                        <option value="Mining">Mining</option>
+                        <option value="Construction">Construction</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <label for="quoteApplication">Application</label>
+                    <i class="fas fa-tools form-icon"></i>
+                </div>
+                <div class="form-group floating-group">
+                    <textarea id="quoteNotes" rows="3" placeholder=" "></textarea>
+                    <label for="quoteNotes">Additional Notes</label>
+                    <i class="fas fa-comment form-icon"></i>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="quoteProductPrefill" readonly placeholder="Product of interest will appear here">
+                </div>
+                <div class="live-summary" id="liveSummary"></div>
+                <button type="submit" class="btn-primary btn-full" id="quoteSubmitBtn">
+                    <span>Start Your Order</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/251913748707?text=Hello%20TrueGen%2C%20I'm%20interested%20in%20your%20generators" 
+       class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Dark Mode Toggle -->
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
